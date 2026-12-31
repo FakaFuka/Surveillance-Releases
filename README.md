@@ -2,11 +2,11 @@
 
 Official compiled installers and `SHA256SUMS.txt` checksums for **Surveillance** (zero source code stored in this repository).
 
-## Downloads (`v2.1.0`)
+## Downloads (`v2.1.1`)
 
 | Platform | Architecture | Installer / Archive |
 | :--- | :--- | :--- |
-| Windows 10/11 | 64-bit (`x64`) | [Win64 Setup](https://github.com/FakaFuka/Surveillance-Releases/releases/latest/download/Surveillance-Setup-2.1.0-win64.exe) · [Portable ZIP](https://github.com/FakaFuka/Surveillance-Releases/releases/latest/download/Surveillance-Portable-2.1.0-win64.zip) |
+| Windows 10/11 | 64-bit (`x64`) | [Win64 Setup](https://github.com/FakaFuka/Surveillance-Releases/releases/latest/download/Surveillance-Setup-2.1.1-win64.exe) · [Portable ZIP](https://github.com/FakaFuka/Surveillance-Releases/releases/latest/download/Surveillance-Portable-2.1.1-win64.zip) |
 | Windows 10/11 | 32-bit (`x86`) | Coming later |
 | macOS | Apple Silicon (`arm64`) | Coming later |
 | macOS | Intel (`x64`) | Coming later |
